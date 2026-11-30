@@ -1,0 +1,20 @@
+{
+  "name": "petstore-api-playwright",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Reusable Petstore API automation framework using Playwright and TypeScript",
+  "scripts": {
+    "test": "playwright test",
+    "test:smoke": "playwright test --grep @smoke",
+    "test:pet": "playwright test tests/pet.spec.ts",
+    "test:store": "playwright test tests/store.spec.ts",
+    "test:debug": "playwright test --debug",
+    "type-check": "tsc --noEmit",
+    "report": "playwright show-report reports"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.1",
+    "@types/node": "26.6.11",
+    "typescript": "7.0.2"
+  }
+}
